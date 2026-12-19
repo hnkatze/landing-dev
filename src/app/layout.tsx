@@ -25,7 +25,7 @@ const inter = Inter({
 const siteUrl = "https://flujoo.dev";
 const title = "flujoo — Automatización, agentes de IA y software a medida";
 const description =
-  "Estudio de software en San Pedro Sula para todo LATAM. Diseñamos flujos de automatización, construimos agentes de IA y servidores MCP, y desarrollamos productos web y móviles a medida.";
+  "Estudio de software en San Pedro Sula para LATAM: automatización, agentes de IA, servidores MCP y productos web y móviles a medida.";
 
 export const viewport: Viewport = {
   themeColor: "#1a1a1a",

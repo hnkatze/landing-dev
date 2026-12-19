@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 const siteUrl = "https://flujoo.dev";
 
 // Update these dates when the actual page content changes.
-const homeLastModified = new Date("2026-07-05");
+const homeLastModified = new Date("2026-12-18");
 const legalLastModified = new Date("2026-07-01");
 
 export default function sitemap(): MetadataRoute.Sitemap {
