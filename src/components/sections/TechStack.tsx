@@ -30,6 +30,7 @@ export function TechStack() {
             style={{ fontSize: "clamp(3.25rem, 13vw, 11rem)" }}
           >
             Stack.
+            <span className="sr-only"> Tecnologías con las que construimos</span>
           </h2>
         </ScrollScale>
       </Container>

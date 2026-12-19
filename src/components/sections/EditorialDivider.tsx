@@ -17,7 +17,7 @@ import { Container } from "@/components/layout/Container";
 import { Eyebrow } from "@/components/layout/Eyebrow";
 import { cdn } from "@/lib/cdn";
 
-const words = ["IDEA", "CODIGO", "PRODUCTO", "IMPACTO"];
+const words = ["IDEA", "CÓDIGO", "PRODUCTO", "IMPACTO"];
 
 const stages = [
   {
@@ -41,7 +41,7 @@ const stages = [
   {
     n: "04",
     label: "LAUNCH",
-    title: "Entrega con traccion",
+    title: "Entrega con tracción",
     body: "Publicamos, medimos y dejamos el producto listo para operar.",
   },
 ];
@@ -143,7 +143,7 @@ function DesktopKineticScene() {
           <div className="relative z-10 grid min-h-[100svh] grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] items-center gap-16 py-28">
             <div className="relative z-20 max-w-3xl">
               <Eyebrow tone="invert" className="mb-7 block text-paper">
-                ENTRE LA IDEA Y EL CODIGO
+                ENTRE LA IDEA Y EL CÓDIGO
               </Eyebrow>
 
               <div className="h-[clamp(4.9rem,6.35vw,7.3rem)] [clip-path:inset(0_-18rem_0_0)]">
@@ -244,12 +244,12 @@ function MobileProcessScene() {
             className="max-w-3xl"
           >
             <Eyebrow tone="invert" className="mb-6 block text-paper">
-              ENTRE LA IDEA Y EL CODIGO
+              ENTRE LA IDEA Y EL CÓDIGO
             </Eyebrow>
 
             <h2 className="font-display text-[clamp(3rem,13vw,6.6rem)] font-semibold leading-[0.95] tracking-normal text-paper">
               IDEA.
-              <span className="block">CODIGO.</span>
+              <span className="block">CÓDIGO.</span>
               <span className="block">PRODUCTO.</span>
               <span className="block">IMPACTO.</span>
             </h2>
@@ -286,9 +286,9 @@ function MobileProcessScene() {
                     {stage.label}
                   </span>
                 </div>
-                <h3 className="mt-8 font-display text-3xl font-semibold leading-tight tracking-normal text-paper">
+                <p className="mt-8 font-display text-3xl font-semibold leading-tight tracking-normal text-paper">
                   {stage.title}
-                </h3>
+                </p>
                 <p className="mt-3 max-w-sm text-sm leading-relaxed text-paper/65">
                   {stage.body}
                 </p>

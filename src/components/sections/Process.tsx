@@ -47,6 +47,7 @@ export function Process() {
             style={{ fontSize: "clamp(3.25rem, 13vw, 11rem)" }}
           >
             Método.
+            <span className="sr-only"> Método de trabajo: análisis, diseño, desarrollo y entrega</span>
           </h2>
         </ScrollScale>
 

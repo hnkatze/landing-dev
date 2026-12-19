@@ -69,6 +69,7 @@ export function Team() {
             style={{ fontSize: "clamp(3.25rem, 13vw, 11rem)" }}
           >
             Equipo.
+            <span className="sr-only"> El equipo de desarrollo de flujoo</span>
           </h2>
         </ScrollScale>
 

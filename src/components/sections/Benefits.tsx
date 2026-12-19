@@ -63,6 +63,7 @@ export function Benefits() {
             style={{ fontSize: "clamp(3.25rem, 13vw, 11rem)" }}
           >
             Resultados.
+            <span className="sr-only"> Resultados del estudio en cifras</span>
           </h2>
         </ScrollScale>
 

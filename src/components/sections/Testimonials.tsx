@@ -48,6 +48,7 @@ export function Testimonials() {
             style={{ fontSize: "clamp(3.25rem, 13vw, 11rem)" }}
           >
             Voces.
+            <span className="sr-only"> Testimonios de clientes de flujoo</span>
           </h2>
         </ScrollScale>
 

@@ -93,6 +93,7 @@ export function Projects() {
             style={{ fontSize: "clamp(3.25rem, 13vw, 11rem)" }}
           >
             Proyectos.
+            <span className="sr-only"> Proyectos web y e-commerce desarrollados para clientes en Honduras</span>
           </h2>
         </ScrollScale>
 

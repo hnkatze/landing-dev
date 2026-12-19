@@ -62,6 +62,7 @@ export function Services() {
             style={{ fontSize: "clamp(3rem, 12vw, 10rem)" }}
           >
             Lo que hacemos.
+            <span className="sr-only"> Servicios de automatización, agentes de IA, MCP y software a medida</span>
           </h2>
         </ScrollScale>
       </Container>

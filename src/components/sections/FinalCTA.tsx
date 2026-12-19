@@ -22,6 +22,7 @@ export function FinalCTA() {
             style={{ fontSize: "clamp(3.5rem, 14vw, 11rem)" }}
           >
             <SplitWords text="Tu turno." />
+            <span className="sr-only"> Cuéntanos qué necesitas y recibe una propuesta en 48 horas</span>
           </h2>
         </div>
 
