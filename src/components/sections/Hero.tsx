@@ -133,7 +133,9 @@ export function Hero() {
             src={cdn("/media/altumcode-P2SkP_PXhlU-unsplash.jpg")}
             alt="Espacio de trabajo del estudio"
             fill
-            priority
+            loading="eager"
+            fetchPriority="high"
+            quality={60}
             sizes="100vw"
             className="object-cover object-center"
           />

@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    inlineCss: true,
+  },
   async redirects() {
     return [
       {
@@ -12,6 +15,7 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    qualities: [60, 75],
     remotePatterns: [
       {
         protocol: "https",
