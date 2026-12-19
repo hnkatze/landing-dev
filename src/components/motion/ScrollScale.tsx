@@ -8,6 +8,8 @@ import {
 } from "motion/react";
 import { useRef, type ReactNode } from "react";
 
+const MIN_OPACITY = 0.5;
+
 type ScrollScaleProps = {
   children: ReactNode;
   className?: string;
@@ -35,10 +37,13 @@ export function ScrollScale({
   });
 
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], [from, to, from]);
+  // Never fade below MIN_OPACITY so large headings keep WCAG contrast
+  // (3:1 for large text) even at the start/end of the scroll range.
+  const edgeOpacity = Math.max(fromOpacity, MIN_OPACITY);
   const opacity = useTransform(
     scrollYProgress,
     [0, 0.4, 0.6, 1],
-    [fromOpacity, toOpacity, toOpacity, fromOpacity],
+    [edgeOpacity, toOpacity, toOpacity, edgeOpacity],
   );
 
   if (reduce) {
