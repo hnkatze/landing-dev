@@ -1,0 +1,21 @@
+# flujoo
+
+> Estudio de software en San Pedro Sula, Honduras, que trabaja con empresas de todo LATAM. Diseña flujos de automatización, construye agentes de IA y servidores MCP, y desarrolla productos web y móviles a medida.
+
+## Servicios
+
+- Automatización e IA: n8n, Zapier, bots y workflows con IA.
+- Agentes de IA y servidores MCP: integraciones con Claude y OpenAI, chatbots que capturan leads.
+- Software a medida: web, móvil y escritorio.
+- SaaS propios, backend y APIs, apps móviles.
+- Tutorías, mentorías y charlas técnicas.
+
+## Páginas
+
+- [Inicio](https://flujoo.dev/): servicios, proyectos, método de trabajo, equipo y preguntas frecuentes.
+- [Privacidad](https://flujoo.dev/privacidad): política de privacidad.
+- [Términos](https://flujoo.dev/terminos): términos y condiciones.
+
+## Contacto
+
+- Correo: hola@flujoo.dev

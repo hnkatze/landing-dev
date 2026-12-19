@@ -9,6 +9,7 @@ import { TechStack } from "@/components/sections/TechStack";
 import { Team } from "@/components/sections/Team";
 import { Testimonials } from "@/components/sections/Testimonials";
 import { FinalCTA } from "@/components/sections/FinalCTA";
+import { FAQ } from "@/components/sections/FAQ";
 import { Footer } from "@/components/sections/Footer";
 import { ChatButton } from "@/components/chat/ChatButton";
 
@@ -25,6 +26,7 @@ export default function Home() {
       <TechStack />
       <Team />
       <Testimonials />
+      <FAQ />
       <FinalCTA />
       <Footer />
       <ChatButton />

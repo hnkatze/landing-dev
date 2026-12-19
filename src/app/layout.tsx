@@ -98,6 +98,22 @@ const jsonLd = {
         addressCountry: "HN",
       },
       areaServed: "Latin America",
+      hasOfferCatalog: {
+        "@type": "OfferCatalog",
+        name: "Servicios de flujoo",
+        itemListElement: [
+          "Automatización e IA",
+          "Agentes de IA y servidores MCP",
+          "Software a medida (web, móvil y escritorio)",
+          "SaaS propios",
+          "Backend y APIs",
+          "Apps móviles",
+          "Tutorías y charlas técnicas",
+        ].map((name) => ({
+          "@type": "Offer",
+          itemOffered: { "@type": "Service", name },
+        })),
+      },
       knowsAbout: [
         "automatización",
         "agentes de IA",
